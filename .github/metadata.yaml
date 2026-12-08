@@ -3,4 +3,4 @@ description: "Shared namespace for NIST Federal Information Processing Standards
 homepage: "https://rule.codes"
 readme:
   family: E
-layer: standards
+class: standard
