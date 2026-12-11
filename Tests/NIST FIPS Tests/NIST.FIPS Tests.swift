@@ -8,5 +8,10 @@ extension NIST.FIPS {
         func exists() {
             #expect(NIST.FIPS.self == NIST.FIPS.self)
         }
+
+        @Test
+        func `importing NIST FIPS also imports NIST`() {
+            #expect(NIST.self == NIST.self)
+        }
     }
 }
