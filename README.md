@@ -4,6 +4,13 @@ Shared namespace for NIST Federal Information Processing Standards.
 
 Class: standard.
 
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/nist-fips", branch: "main")`
+- `.product(name: "NIST FIPS", package: "nist-fips")`
+
 ## Products
 
 - `NIST FIPS` (library)
