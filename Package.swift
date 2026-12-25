@@ -15,13 +15,13 @@ let package = Package(
         .library(name: "NIST FIPS", targets: ["NIST FIPS"])
     ],
     dependencies: [
-        .package(url: "https://github.com/rule-codes/nist", branch: "main")
+        .package(url: "https://github.com/rule-codes/nist-publications", branch: "main")
     ],
     targets: [
         .target(
             name: "NIST FIPS",
             dependencies: [
-                .product(name: "NIST", package: "nist")
+                .product(name: "NIST", package: "nist-publications")
             ]
         ),
         .testTarget(
